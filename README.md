@@ -1,5 +1,7 @@
 # Rust MIR Explorer
 
+[Open Rust MIR Explorer](https://rust-mir-explorer.judeyoung950621.workers.dev/)
+
 Rust MIR Explorer is an open-source hobby project for exploring how Rust source code compiles to MIR (Mid-level Intermediate Representation). View the compiler's MIR as text or explore its basic blocks in an interactive control flow graph (CFG).
 
 ## Local development
@@ -45,7 +47,7 @@ Compilation requires network access and depends on the public service's availabi
 
 ## Hosting
 
-Static deployment on Cloudflare Pages is a later milestone with a $0 hosting budget. The local MVP uses the public Playground API without embedded credentials. Keep `node_modules` and generated build output out of version control.
+Cloudflare Workers serves the static app. The browser calls the public Rust Playground API without embedded credentials. Keep `node_modules` and generated build output out of version control.
 
 ## Implementation plan
 
@@ -77,4 +79,3 @@ pub fn absolute_value(x: i32) -> i32 {
 
 - Select a function when the source contains multiple functions.
 - Support additional Rust compiler channels.
-- Deploy the app as a public static site on Cloudflare Pages within the $0 hosting budget.

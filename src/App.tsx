@@ -41,7 +41,16 @@ export function App() {
   return (
     <main className="workspace">
       <header className="toolbar">
-        <h1>Rust MIR Explorer</h1>
+        <div className="project">
+          <h1>Rust MIR Explorer</h1>
+          <a
+            href="https://github.com/judeyoung950621-blip/rust-mir-explorer"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
         <div className="compile-controls">
           <span className="status" data-status={compilation.status} role="status">
             {statusLabels[compilation.status]}

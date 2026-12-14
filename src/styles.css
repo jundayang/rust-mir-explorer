@@ -22,7 +22,7 @@ body {
   padding: clamp(0.875rem, 2.5vw, 2rem);
 }
 
-.toolbar, .compile-controls {
+.toolbar, .project, .compile-controls {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -32,6 +32,14 @@ body {
 .toolbar {
   justify-content: space-between;
 }
+
+.project a {
+  color: #f3a66c;
+  font-size: 0.875rem;
+  text-underline-offset: 0.2em;
+}
+
+.project a:hover { color: #ffc293; }
 
 h1 {
   margin: 0;
